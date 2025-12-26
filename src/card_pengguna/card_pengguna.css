@@ -1,0 +1,181 @@
+.card-pengguna-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  padding: 2rem;
+}
+
+.card-pengguna-container {
+  width: 550px;
+  height: 350px;
+  background: linear-gradient(135deg, #0f9b0f, #2E8B57);
+  color: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 25px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-pengguna-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.card-pengguna-logo {
+  width: 60px;
+  height: auto;
+  margin-right: 15px;
+}
+
+.logo-fallback {
+  width: 60px;
+  height: 60px;
+  margin-right: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.1);
+  border-radius: 8px;
+}
+
+.logo-icon {
+  font-size: 45px;
+  color: rgba(255,255,255,0.8);
+}
+
+.card-pengguna-header h2 {
+  font-size: 1.8rem;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.card-pengguna-body {
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-pengguna-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 1rem;
+  line-height: 1.8;
+  text-align: center;
+  width: 100%;
+}
+
+.card-pengguna-info p {
+  margin: 4px 0;
+}
+
+.card-pengguna-info strong {
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.role-admin {
+  color: #fbbf24;
+  font-weight: bold;
+}
+
+.role-user {
+  color: #a7ffaa;
+  font-weight: bold;
+}
+
+.status-active {
+  color: #d4edda;
+  font-weight: bold;
+  background-color: rgba(255,255,255,0.2);
+  padding: 4px 12px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.status-inactive {
+  color: #f8d7da;
+  font-weight: bold;
+  background-color: rgba(255,255,255,0.2);
+  padding: 4px 12px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.status-pending {
+  color: #fff3cd;
+  font-weight: bold;
+  background-color: rgba(255,255,255,0.2);
+  padding: 4px 12px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.card-pengguna-footer {
+  text-align: center;
+  font-style: italic;
+  font-size: 0.95rem;
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.print-button {
+  margin-top: 2rem;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.print-button:hover {
+  background-color: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.back-button {
+  margin-top: 2rem;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.back-button:hover {
+  background-color: #5a6268;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.center-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  font-size: 1.2rem;
+  color: #555;
+}
